@@ -166,26 +166,26 @@ const newToken = await lazada.refreshToken();
 
 | # | Method | Endpoint | Description |
 |---|--------|----------|-------------|
-| 1 | [`getOrders()`](src/module/lazada/api/order.api.ts:64) | `GET /orders/get` | Get orders with filters & pagination (raw response) |
-| 2 | [`getAllOrders()`](src/module/lazada/api/order.api.ts:100) | `GET /orders/get` | Auto-paginate through all orders (returns flat array) |
-| 3 | [`getOrderDetail()`](src/module/lazada/api/order.api.ts:156) | `GET /order/get` | Get single order detail |
-| 4 | [`getOrderItems()`](src/module/lazada/api/order.api.ts:187) | `GET /order/items/get` | Get items in an order |
-| 5 | [`getMultipleOrderItems()`](src/module/lazada/api/order.api.ts:215) | `GET /orders/items/get` | Get items in multiple orders (max 50) |
-| 6 | [`getShipmentProviders()`](src/module/lazada/api/order.api.ts:244) | `GET /order/shipment/providers/get` | Get available shipment providers |
-| 7 | [`packOrder()`](src/module/lazada/api/order.api.ts:275) | `POST /order/fulfill/pack` | Pack order (SetToPack) |
-| 8 | [`recreatePackage()`](src/module/lazada/api/order.api.ts:312) | `POST /order/fulfill/pack` | Repack order (SetRepack) |
-| 9 | [`setReadyToShip()`](src/module/lazada/api/order.api.ts:345) | `POST /order/package/rts` | Set package ready to ship (SetRTS) |
-| 10 | [`printAWB()`](src/module/lazada/api/order.api.ts:381) | `GET /order/document/awb/pdf/get` | Print AWB shipping label PDF |
-| 11 | [`getShippingLabel()`](src/module/lazada/api/order.api.ts:410) | `POST /order/package/document/get` | Get shipping labels V2 |
-| 12 | [`traceOrder()`](src/module/lazada/api/order.api.ts:441) | `GET /logistic/order/trace` | Trace logistics status |
-| 13 | [`confirmDeliveryForDBS()`](src/module/lazada/api/order.api.ts:473) | `POST /order/delivery/confirm` | Confirm DBS delivery success |
-| 14 | [`failedDeliveryForDBS()`](src/module/lazada/api/order.api.ts:505) | `POST /order/failed_delivery/confirm` | Confirm DBS delivery failed |
+| 1 | [`getOrders()`](src/module/lazada/api/order.api.ts#L64) | `GET /orders/get` | Get orders with filters & pagination (raw response) |
+| 2 | [`getAllOrders()`](src/module/lazada/api/order.api.ts#L100) | `GET /orders/get` | Auto-paginate through all orders (returns flat array) |
+| 3 | [`getOrderDetail()`](src/module/lazada/api/order.api.ts#L156) | `GET /order/get` | Get single order detail |
+| 4 | [`getOrderItems()`](src/module/lazada/api/order.api.ts#L187) | `GET /order/items/get` | Get items in an order |
+| 5 | [`getMultipleOrderItems()`](src/module/lazada/api/order.api.ts#L215) | `GET /orders/items/get` | Get items in multiple orders (max 50) |
+| 6 | [`getShipmentProviders()`](src/module/lazada/api/order.api.ts#L244) | `GET /order/shipment/providers/get` | Get available shipment providers |
+| 7 | [`packOrder()`](src/module/lazada/api/order.api.ts#L275) | `POST /order/fulfill/pack` | Pack order (SetToPack) |
+| 8 | [`recreatePackage()`](src/module/lazada/api/order.api.ts#L312) | `POST /order/fulfill/pack` | Repack order (SetRepack) |
+| 9 | [`setReadyToShip()`](src/module/lazada/api/order.api.ts#L345) | `POST /order/package/rts` | Set package ready to ship (SetRTS) |
+| 10 | [`printAWB()`](src/module/lazada/api/order.api.ts#L381) | `GET /order/document/awb/pdf/get` | Print AWB shipping label PDF |
+| 11 | [`getShippingLabel()`](src/module/lazada/api/order.api.ts#L410) | `POST /order/package/document/get` | Get shipping labels V2 |
+| 12 | [`traceOrder()`](src/module/lazada/api/order.api.ts#L441) | `GET /logistic/order/trace` | Trace logistics status |
+| 13 | [`confirmDeliveryForDBS()`](src/module/lazada/api/order.api.ts#L473) | `POST /order/delivery/confirm` | Confirm DBS delivery success |
+| 14 | [`failedDeliveryForDBS()`](src/module/lazada/api/order.api.ts#L505) | `POST /order/failed_delivery/confirm` | Confirm DBS delivery failed |
 
 ### `getOrders` vs `getAllOrders` — Key Differences
 
 | Aspect | `getOrders()` | `getAllOrders()` |
 |--------|---------------|------------------|
-| **Return type** | [`LazadaResponseGetOrders`](src/module/lazada/dto/response/order.response.ts:153) — contains `{ code, data: { countTotal, count, orders }, request_id }` | [`LazadaOrderDetail[]`](src/module/lazada/dto/response/order.response.ts:54) — flat array of orders only |
+| **Return type** | [`LazadaResponseGetOrders`](src/module/lazada/dto/response/order.response.ts#L153) — contains `{ code, data: { countTotal, count, orders }, request_id }` | [`LazadaOrderDetail[]`](src/module/lazada/dto/response/order.response.ts#L54) — flat array of orders only |
 | **Pagination** | Manual — you control `offset` and `limit` | Automatic — loops with `offset += 100` until all orders are collected |
 | **Max limit** | 100 per request (configurable) | Fixed at 100 per internal request |
 | **Max offset** | 5000 (enforced by API) | 5000 (stops automatically) |
@@ -297,7 +297,7 @@ await lazada.failedDeliveryForDBS({
 | `getCategoryAttributes(categoryId)` | Get category attributes | ⚠️ Not exposed on `LazadaModule` class — import directly from module |
 | `getBrands()` | Get brand list | |
 
-> **Deprecated endpoints (legacy constants only):** The constant `SET_STATUS_TO_PACKED_BY_MARKETPLACE = '/order/pack'` is defined in `constant.ts` but **not used** by any exported function. The old Lazada `/order/pack` endpoint has been replaced by `/order/fulfill/pack` (used by [`packOrder()`](src/module/lazada/api/order.api.ts:275) and [`recreatePackage()`](src/module/lazada/api/order.api.ts:312)). Do not use the old endpoint.
+> **Deprecated endpoints (legacy constants only):** The constant `SET_STATUS_TO_PACKED_BY_MARKETPLACE = '/order/pack'` is defined in `constant.ts` but **not used** by any exported function. The old Lazada `/order/pack` endpoint has been replaced by `/order/fulfill/pack` (used by [`packOrder()`](src/module/lazada/api/order.api.ts#L275) and [`recreatePackage()`](src/module/lazada/api/order.api.ts#L312)). Do not use the old endpoint.
 
 ### Example
 

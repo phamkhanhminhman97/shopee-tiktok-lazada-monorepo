@@ -186,9 +186,9 @@ Các tham số chung được tự động thêm bởi `buildBasePayload()` tron
 ### 2.1 GetOrders — Lấy danh sách đơn hàng
 
 > **Endpoint:** `GET /orders/get`  
-> **Module:** [`getOrders()`](packages/lazada-api-client/src/module/lazada/api/order.api.ts:64)  
-> **Request DTO:** [`GetOrdersRequest`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts:5)  
-> **Response DTO:** [`LazadaResponseGetOrders`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:153)
+> **Module:** [`getOrders()`](../src/module/lazada/api/order.api.ts#L64)  
+> **Request DTO:** [`GetOrdersRequest`](../src/module/lazada/dto/request/order.request.ts#L5)  
+> **Response DTO:** [`LazadaResponseGetOrders`](../src/module/lazada/dto/response/order.response.ts#L153)
 
 #### Request Parameters
 
@@ -273,9 +273,9 @@ Các tham số chung được tự động thêm bởi `buildBasePayload()` tron
 ### 2.2 GetOrder — Lấy chi tiết một đơn hàng
 
 > **Endpoint:** `GET /order/get`  
-> **Module:** [`getOrderById()`](packages/lazada-api-client/src/module/lazada/api/order.api.ts:156)  
-> **Request DTO:** [`GetOrderRequest`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts:64)  
-> **Response DTO:** [`LazadaResponseGetOrder`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:163)
+> **Module:** [`getOrderById()`](../src/module/lazada/api/order.api.ts#L156)  
+> **Request DTO:** [`GetOrderRequest`](../src/module/lazada/dto/request/order.request.ts#L64)  
+> **Response DTO:** [`LazadaResponseGetOrder`](../src/module/lazada/dto/response/order.response.ts#L163)
 
 #### Request Parameters
 
@@ -300,9 +300,9 @@ Response data là một object [`LazadaOrderDetail`](#lazadaorderdetail-fields) 
 ### 2.3 GetOrderItems — Lấy sản phẩm trong đơn
 
 > **Endpoint:** `GET /order/items/get`  
-> **Module:** [`getOrderItems()`](packages/lazada-api-client/src/module/lazada/api/order.api.ts:187)  
-> **Request DTO:** [`GetOrderItemsRequest`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts:74)  
-> **Response DTO:** [`LazadaResponseGetOrderItems`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:386)
+> **Module:** [`getOrderItems()`](../src/module/lazada/api/order.api.ts#L187)  
+> **Request DTO:** [`GetOrderItemsRequest`](../src/module/lazada/dto/request/order.request.ts#L74)  
+> **Response DTO:** [`LazadaResponseGetOrderItems`](../src/module/lazada/dto/response/order.response.ts#L386)
 
 #### Request Parameters
 
@@ -328,9 +328,9 @@ Response data là một object [`LazadaOrderDetail`](#lazadaorderdetail-fields) 
 ### 2.4 GetMultipleOrderItems — Lấy sản phẩm nhiều đơn
 
 > **Endpoint:** `GET /orders/items/get`  
-> **Module:** [`getMultipleOrderItems()`](packages/lazada-api-client/src/module/lazada/api/order.api.ts:215)  
-> **Request DTO:** [`GetMultipleOrderItemsRequest`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts:85)  
-> **Response DTO:** [`LazadaResponseGetMultipleOrderItems`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:406)
+> **Module:** [`getMultipleOrderItems()`](../src/module/lazada/api/order.api.ts#L215)  
+> **Request DTO:** [`GetMultipleOrderItemsRequest`](../src/module/lazada/dto/request/order.request.ts#L85)  
+> **Response DTO:** [`LazadaResponseGetMultipleOrderItems`](../src/module/lazada/dto/response/order.response.ts#L406)
 
 #### Request Parameters
 
@@ -358,7 +358,7 @@ Response data là một object [`LazadaOrderDetail`](#lazadaorderdetail-fields) 
 
 ### 📋 OrderItem — Chi tiết sản phẩm (dùng chung)
 
-> **Interface:** [`OrderItem`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:174)
+> **Interface:** [`OrderItem`](../src/module/lazada/dto/response/order.response.ts#L174)
 
 #### 🔑 Định danh
 
@@ -501,9 +501,9 @@ Response data là một object [`LazadaOrderDetail`](#lazadaorderdetail-fields) 
 ### 2.5 GetShipmentProviders — Lấy nhà vận chuyển
 
 > **Endpoint:** `GET /order/shipment/providers/get`  
-> **Module:** [`getShipmentProviders()`](packages/lazada-api-client/src/module/lazada/api/order.api.ts:244)  
-> **Request DTO:** [`GetShipmentProvidersRequest`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts:165)  
-> **Response DTO:** [`LazadaResponseShipmentProviders`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:491)
+> **Module:** [`getShipmentProviders()`](../src/module/lazada/api/order.api.ts#L244)  
+> **Request DTO:** [`GetShipmentProvidersRequest`](../src/module/lazada/dto/request/order.request.ts#L165)  
+> **Response DTO:** [`LazadaResponseShipmentProviders`](../src/module/lazada/dto/response/order.response.ts#L491)
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
@@ -517,9 +517,9 @@ Response data là một object [`LazadaOrderDetail`](#lazadaorderdetail-fields) 
 
 > **Endpoint:** `POST /order/fulfill/pack`  
 > **Action:** `SetToPack`  
-> **Module:** [`packOrder()`](packages/lazada-api-client/src/module/lazada/api/order.api.ts:275)  
-> **Request DTO:** [`PackOrderRequest`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts:98)  
-> **Response DTO:** [`LazadaResponsePackOrder`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:440)
+> **Module:** [`packOrder()`](../src/module/lazada/api/order.api.ts#L275)  
+> **Request DTO:** [`PackOrderRequest`](../src/module/lazada/dto/request/order.request.ts#L98)  
+> **Response DTO:** [`LazadaResponsePackOrder`](../src/module/lazada/dto/response/order.response.ts#L440)
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
@@ -534,9 +534,9 @@ Response data là một object [`LazadaOrderDetail`](#lazadaorderdetail-fields) 
 
 > **Endpoint:** `POST /order/fulfill/pack`  
 > **Action:** `SetRepack`  
-> **Module:** [`recreatePackage()`](packages/lazada-api-client/src/module/lazada/api/order.api.ts:312)  
-> **Request DTO:** [`RecreatePackageRequest`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts:124)  
-> **Response DTO:** [`LazadaResponseRecreatePackage`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:616)
+> **Module:** [`recreatePackage()`](../src/module/lazada/api/order.api.ts#L312)  
+> **Request DTO:** [`RecreatePackageRequest`](../src/module/lazada/dto/request/order.request.ts#L124)  
+> **Response DTO:** [`LazadaResponseRecreatePackage`](../src/module/lazada/dto/response/order.response.ts#L616)
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
@@ -550,9 +550,9 @@ Response data là một object [`LazadaOrderDetail`](#lazadaorderdetail-fields) 
 ### 2.8 PrintAWB — In vận đơn
 
 > **Endpoint:** `GET /order/document/awb/pdf/get`  
-> **Module:** [`printAWB()`](packages/lazada-api-client/src/module/lazada/api/order.api.ts:381)  
-> **Request DTO:** [`PrintAWBRequest`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts:176)  
-> **Response DTO:** [`LazadaResponsePrintAWB`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:508)
+> **Module:** [`printAWB()`](../src/module/lazada/api/order.api.ts#L381)  
+> **Request DTO:** [`PrintAWBRequest`](../src/module/lazada/dto/request/order.request.ts#L176)  
+> **Response DTO:** [`LazadaResponsePrintAWB`](../src/module/lazada/dto/response/order.response.ts#L508)
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
@@ -566,9 +566,9 @@ Response data là một object [`LazadaOrderDetail`](#lazadaorderdetail-fields) 
 ### 2.9 GetShippingLabel — In nhãn vận chuyển (V2)
 
 > **Endpoint:** `POST /order/package/document/get`  
-> **Module:** [`getShippingLabel()`](packages/lazada-api-client/src/module/lazada/api/order.api.ts:410)  
-> **Request DTO:** [`GetShippingLabelRequest`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts:191)  
-> **Response DTO:** [`LazadaResponseShippingLabel`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:528)
+> **Module:** [`getShippingLabel()`](../src/module/lazada/api/order.api.ts#L410)  
+> **Request DTO:** [`GetShippingLabelRequest`](../src/module/lazada/dto/request/order.request.ts#L191)  
+> **Response DTO:** [`LazadaResponseShippingLabel`](../src/module/lazada/dto/response/order.response.ts#L528)
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
@@ -580,9 +580,9 @@ Response data là một object [`LazadaOrderDetail`](#lazadaorderdetail-fields) 
 
 > **Endpoint:** `POST /order/package/rts`  
 > **Action:** `SetRTS`  
-> **Module:** [`setReadyToShip()`](packages/lazada-api-client/src/module/lazada/api/order.api.ts:345)  
-> **Request DTO:** [`ReadyToShipRequest`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts:140)  
-> **Response DTO:** [`LazadaResponseRTSOrder`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:464)
+> **Module:** [`setReadyToShip()`](../src/module/lazada/api/order.api.ts#L345)  
+> **Request DTO:** [`ReadyToShipRequest`](../src/module/lazada/dto/request/order.request.ts#L140)  
+> **Response DTO:** [`LazadaResponseRTSOrder`](../src/module/lazada/dto/response/order.response.ts#L464)
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
@@ -598,9 +598,9 @@ Response data là một object [`LazadaOrderDetail`](#lazadaorderdetail-fields) 
 ### 2.11 TraceOrder — Tra cứu vận chuyển
 
 > **Endpoint:** `GET /logistic/order/trace`  
-> **Module:** [`traceOrder()`](packages/lazada-api-client/src/module/lazada/api/order.api.ts:441)  
-> **Request DTO:** [`TraceOrderRequest`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts:201)  
-> **Response DTO:** [`LazadaResponseTraceOrder`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:566)
+> **Module:** [`traceOrder()`](../src/module/lazada/api/order.api.ts#L441)  
+> **Request DTO:** [`TraceOrderRequest`](../src/module/lazada/dto/request/order.request.ts#L201)  
+> **Response DTO:** [`LazadaResponseTraceOrder`](../src/module/lazada/dto/response/order.response.ts#L566)
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
@@ -612,9 +612,9 @@ Response data là một object [`LazadaOrderDetail`](#lazadaorderdetail-fields) 
 ### 2.12 ConfirmDeliveryForDBS — Xác nhận giao hàng (DBS)
 
 > **Endpoint:** `POST /order/delivery/confirm`  
-> **Module:** [`confirmDeliveryForDBS()`](packages/lazada-api-client/src/module/lazada/api/order.api.ts:473)  
-> **Request DTO:** [`ConfirmDeliveryForDBSRequest`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts:217)  
-> **Response DTO:** [`LazadaResponseConfirmDeliveryDBS`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:584)
+> **Module:** [`confirmDeliveryForDBS()`](../src/module/lazada/api/order.api.ts#L473)  
+> **Request DTO:** [`ConfirmDeliveryForDBSRequest`](../src/module/lazada/dto/request/order.request.ts#L217)  
+> **Response DTO:** [`LazadaResponseConfirmDeliveryDBS`](../src/module/lazada/dto/response/order.response.ts#L584)
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
@@ -628,9 +628,9 @@ Response data là một object [`LazadaOrderDetail`](#lazadaorderdetail-fields) 
 ### 2.13 FailedDeliveryForDBS — Xác nhận giao thất bại (DBS)
 
 > **Endpoint:** `POST /order/failed_delivery/confirm`  
-> **Module:** [`failedDeliveryForDBS()`](packages/lazada-api-client/src/module/lazada/api/order.api.ts:505)  
-> **Request DTO:** [`FailedDeliveryForDBSRequest`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts:233)  
-> **Response DTO:** [`LazadaResponseFailedDeliveryDBS`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts:596)
+> **Module:** [`failedDeliveryForDBS()`](../src/module/lazada/api/order.api.ts#L505)  
+> **Request DTO:** [`FailedDeliveryForDBSRequest`](../src/module/lazada/dto/request/order.request.ts#L233)  
+> **Response DTO:** [`LazadaResponseFailedDeliveryDBS`](../src/module/lazada/dto/response/order.response.ts#L596)
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
@@ -739,7 +739,7 @@ flowchart TD
 
 ## 4. Phương thức thanh toán (Payment Options)
 
-> **Module:** [`payment-options.ts`](packages/lazada-api-client/src/module/lazada/common/payment-options.ts)  
+> **Module:** [`payment-options.ts`](../src/module/lazada/common/payment-options.ts)  
 > **Helper functions:**
 > - `LazadaModule.getPaymentMethodsByCountry(country)`
 > - `LazadaModule.isPaymentMethodAvailableInCountry(country, method)`
@@ -797,10 +797,10 @@ flowchart TD
 
 | File | Mô tả |
 |------|-------|
-| [`order.request.ts`](packages/lazada-api-client/src/module/lazada/dto/request/order.request.ts) | Request DTOs cho tất cả Order API |
-| [`order.response.ts`](packages/lazada-api-client/src/module/lazada/dto/response/order.response.ts) | Response types cho tất cả Order API |
-| [`order.api.ts`](packages/lazada-api-client/src/module/lazada/api/order.api.ts) | Implementation của 14 Order API functions |
-| [`constant.ts`](packages/lazada-api-client/src/module/lazada/common/constant.ts) | API paths, status enums, constants |
-| [`payment-options.ts`](packages/lazada-api-client/src/module/lazada/common/payment-options.ts) | Payment methods enums & helpers |
-| [`helper.ts`](packages/lazada-api-client/src/module/lazada/common/helper.ts) | HTTP helpers, signature, auth |
-| [`index.ts`](packages/lazada-api-client/src/module/lazada/index.ts) | `LazadaModule` class public API |
+| [`order.request.ts`](../src/module/lazada/dto/request/order.request.ts) | Request DTOs cho tất cả Order API |
+| [`order.response.ts`](../src/module/lazada/dto/response/order.response.ts) | Response types cho tất cả Order API |
+| [`order.api.ts`](../src/module/lazada/api/order.api.ts) | Implementation của 14 Order API functions |
+| [`constant.ts`](../src/module/lazada/common/constant.ts) | API paths, status enums, constants |
+| [`payment-options.ts`](../src/module/lazada/common/payment-options.ts) | Payment methods enums & helpers |
+| [`helper.ts`](../src/module/lazada/common/helper.ts) | HTTP helpers, signature, auth |
+| [`index.ts`](../src/module/lazada/index.ts) | `LazadaModule` class public API |
