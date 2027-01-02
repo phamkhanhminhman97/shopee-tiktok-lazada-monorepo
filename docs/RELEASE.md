@@ -83,7 +83,7 @@ Then version the all-in-one package. This command automatically syncs its depend
 Publish the all-in-one package last:
 
 ```bash
-npm run version-all-in-one
+npm run version-patch-all-in-one
 npm run build
 npm run pack:all
 npm run publish-all-in-one
